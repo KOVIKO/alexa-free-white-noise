@@ -19,7 +19,7 @@ const Alexa = require("ask-sdk-core");
 //   - Any static file host that supports HTTPS
 // ──────────────────────────────────────────────
 const AUDIO_URL =
-  "https://YOUR-BUCKET.s3.amazonaws.com/white_noise.mp3";
+  "https://raw.githubusercontent.com/KOVIKO/alexa-free-white-noise/main/white_noise.mp3";
 
 const AUDIO_TOKEN = "white-noise-track-1";
 
