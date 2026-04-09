@@ -1,0 +1,49 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "free white noise",
+      "intents": [
+        {
+          "name": "PlayWhiteNoiseIntent",
+          "slots": [],
+          "samples": [
+            "play",
+            "play white noise",
+            "start",
+            "start white noise",
+            "start playing",
+            "begin",
+            "play some white noise",
+            "turn on white noise",
+            "play noise",
+            "play sound"
+          ]
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        }
+      ]
+    }
+  }
+}

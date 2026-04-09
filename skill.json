@@ -1,0 +1,42 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Plays white noise on loop to help you relax or sleep.",
+          "examplePhrases": [
+            "Alexa, play free white noise",
+            "Alexa, open free white noise",
+            "Alexa, ask free white noise to play"
+          ],
+          "name": "Free White Noise",
+          "description": "A simple skill that plays soothing white noise on an infinite loop. Say 'Alexa, play free white noise' to start, and 'Alexa, stop' to end."
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Say 'Alexa, play free white noise' to start playback. Say 'Alexa, stop' to stop.",
+      "category": "HEALTH_AND_FITNESS",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:YOUR_ACCOUNT_ID:function:FreeWhiteNoise"
+        },
+        "interfaces": [
+          {
+            "type": "AUDIO_PLAYER"
+          }
+        ]
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "isChildDirected": false,
+      "usesPersonalInfo": false
+    }
+  }
+}
